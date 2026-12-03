@@ -1,1 +1,0 @@
-# Lefto-backend
